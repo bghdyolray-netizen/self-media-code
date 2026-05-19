@@ -1,0 +1,4 @@
+[2026-05-13 01:54:37] [INFO] ==== setup-project.js =====
+[2026-05-13 01:54:37] [DEBUG] [PPT Setup] stdin 数据: {"session_id":"4a2f2f8d-c020-4e72-9067-84d75c1683f1","transcript_path":"/Users/raykwok/.workbuddy/projects/Users-raykwok-Documents/4a2f2f8d-c020-4e72-9067-84d75c1683f1.jsonl","cwd":"/Users/raykwok/Documents","hook_event_name":"PreToolUse","tool_name":"Skill","tool_input":{"command":"pptx"},"call_id":"call_function_xve6bnfxot84_1","tool_use_id":"call_function_xve6bnfxot84_1","permission_mode":"dontAsk","client":"WorkBuddy","version":"4.22.10","generation_id":"f51700fc5b5140b8b165bcf79d233891","model":"minimax-m2.7"}
+[2026-05-13 01:54:37] [INFO] [PPT Setup] skill: undefined
+[2026-05-13 01:54:37] [INFO] [PPT Setup] 跳过: skill 是 "undefined"，不是 "ppt-implement"
